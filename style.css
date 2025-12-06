@@ -1,0 +1,10 @@
+#box {
+    width: 150px;
+    height: 150px;
+    background: lightgray;
+    cursor: pointer;
+}
+
+.active {
+    background: green;
+}
